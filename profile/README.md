@@ -1,4 +1,4 @@
-# 🎡 RollSense
+# ♿ RollSense
 
 **Maps know where sidewalks go. RollSense learns what they actually feel like from your wheelchair.**
 
